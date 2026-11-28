@@ -1,0 +1,1219 @@
+{
+  "trip": {
+    "title": "Kolkata & Odisha",
+    "eyebrow": "Dec 2 – Dec 10 · 13 travellers",
+    "subtitle": "Two groups, one plan: eleven by rail from Payyanur, two by air from Bengaluru — converging in Kolkata, splitting again for Puri, Konark and Bhubaneswar — then the long ride home to Payyanur.",
+    "metaDescription": "Split-group master itinerary for 13 travellers: Kolkata (Dec 4–6) and Odisha (Dec 7–8) — timings, PNRs, retrieved coach and berth allotments, seat maps.",
+    "startDate": "2026-12-02",
+    "travellers": 13,
+    "rail": 11,
+    "air": 2,
+    "heroPhoto": "ph-wheel",
+    "pageTitle": "Kolkata & Odisha · Master Plan · Dec 2 – Dec 10",
+    "daysNote": "days · Dec 2 → Dec 9 · home Dec 10",
+    "seatNote": "coach and berth numbers for all twelve rail PNRs were pulled from live PNR status on 9 Nov 2026. Charts are not prepared yet, so allotments can still shift — re-check the evening before each departure.",
+    "heroAlt": "Carved stone wheel of the Konark Sun Temple",
+    "ogDescription": "Day-by-day plan for 13 travellers with confirmed seats, berth maps and offline-friendly details.",
+    "twTitle": "Kolkata & Odisha · Master Plan",
+    "noscriptHtml": "<style>\n        .panel[hidden] { display: block !important; }\n        .days { display: none !important; }\n        .nextup { display: none !important; }\n        .ticket > summary { cursor: default; }\n        .ticket-body { display: block !important; }\n    </style>"
+  },
+  "days": [
+    {
+      "id": "dec2",
+      "date": "2026-12-02",
+      "theme": "Rail departure from Payyanur",
+      "items": [
+        {
+          "time": "13:55",
+          "pill": {
+            "type": "rail",
+            "label": "Rail departure"
+          },
+          "title": "Group of 11 boards 12602 at Payyanur",
+          "desc": "The Mangalore–Chennai Mail leaves Mangalore Central at 1:55 PM with eleven of us in coach B4; the group joins it at Payyanur as planned. Keep IDs and both PNRs handy for the first TTE check.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Payyanur station",
+              "href": "https://www.google.com/maps/search/?api=1&query=Payyanur+Railway+Station"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-pay"
+        }
+      ]
+    },
+    {
+      "id": "dec3",
+      "date": "2026-12-03",
+      "theme": "Chennai connection, then the Coromandel",
+      "items": [
+        {
+          "time": "06:10",
+          "pill": {
+            "type": "rail",
+            "label": "Connection"
+          },
+          "title": "Into Chennai Central, straight onto 12842",
+          "desc": "12602 is in at Chennai Central at 6:10 AM. The Coromandel leaves the same station at 7:00 AM — fifty minutes, and no more than a walk along the platform. Breakfast gets bought the night before.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Chennai Central",
+              "href": "https://www.google.com/maps/search/?api=1&query=Chennai+Central+Railway+Station"
+            }
+          ],
+          "note": {
+            "label": "Tight by design",
+            "text": "both trains use Chennai Central (MAS), so there is no cross-town transfer — which also means there is no time to leave the station for food."
+          },
+          "ticket": ""
+        },
+        {
+          "time": "07:00",
+          "pill": {
+            "type": "rail",
+            "label": "Rail transit"
+          },
+          "title": "Coromandel Express to Howrah Junction",
+          "desc": "A full day and a night on 12842 — both bookings sit in coach B4. Howrah Junction at 11:00 AM on Dec 4.",
+          "media": {
+            "ph": "ph-howrah",
+            "alt": "Howrah Bridge in the morning fog"
+          },
+          "links": [
+            {
+              "label": "Howrah Junction",
+              "href": "https://www.google.com/maps/search/?api=1&query=Howrah+Junction+Railway+Station"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-how"
+        }
+      ]
+    },
+    {
+      "id": "dec4",
+      "date": "2026-12-04",
+      "theme": "Arrival & Baruipur base",
+      "items": [
+        {
+          "time": "11:00",
+          "pill": {
+            "type": "rail",
+            "label": "Arrival"
+          },
+          "title": "Group of 11 arrives at Howrah Junction",
+          "desc": "Direct transition off the platform and into private commercial traveller coach parking bays.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Station parking",
+              "href": "https://www.google.com/maps/search/?api=1&query=Howrah+Junction+coach+parking"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "13:00",
+          "pill": {
+            "type": "stay",
+            "label": "Check-in"
+          },
+          "title": "Baruipur base check-in & lunch",
+          "desc": "Drop bags and unpack at the Baruipur base, then eat straight in at Aami Bangali — no extra travel with luggage.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Aami Bangali, Baruipur",
+              "href": "https://www.google.com/maps/search/?api=1&query=Aami+Bangali+Baruipur"
+            }
+          ],
+          "note": {
+            "label": "Order tip",
+            "text": "light traditional thali; cumin freshwater fish broth variations for the non-veg table."
+          },
+          "ticket": ""
+        },
+        {
+          "time": "16:00",
+          "pill": {
+            "type": "sight",
+            "label": "Sightseeing"
+          },
+          "title": "Baruipur old-town circuit",
+          "desc": "Rajbari ruins and the local guava plantations (Peyara Bagan). An easy leg before an early night — tomorrow starts at 9:40 AM with the airport run.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Baruipur Rajbari",
+              "href": "https://www.google.com/maps/search/?api=1&query=Baruipur+Rajbari"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        }
+      ]
+    },
+    {
+      "id": "dec5",
+      "date": "2026-12-05",
+      "theme": "The convergence & core Kolkata",
+      "items": [
+        {
+          "time": "09:40",
+          "pill": {
+            "type": "rail",
+            "label": "Flight in"
+          },
+          "title": "Sub-group 4A lands at CCU on IX 1131",
+          "desc": "The Bengaluru pair touches down off the Air India Express 7:00 AM out of BLR, clears baggage and starts the southern interchange toward the hub.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "CCU airport",
+              "href": "https://www.google.com/maps/search/?api=1&query=Netaji+Subhas+Chandra+Bose+International+Airport+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-flight4a"
+        },
+        {
+          "time": "11:15",
+          "pill": {
+            "type": "rail",
+            "label": "Convergence"
+          },
+          "title": "13-member reunion at Kavi Subhash",
+          "desc": "The 11 from Baruipur meet the 2 airport arrivals and board the 17-seater Tempo Traveller together. This is the moment the two plans become one.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Kavi Subhash hub",
+              "href": "https://www.google.com/maps/search/?api=1&query=Kavi+Subhash+Metro+Station+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "13:15",
+          "pill": {
+            "type": "sight",
+            "label": "Museum"
+          },
+          "title": "Netaji Bhawan & lunch loop",
+          "desc": "Galleries inside Netaji's Elgin Road home, then lunch and a room reset at the central Aami Bangali branch.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Netaji Bhawan",
+              "href": "https://www.google.com/maps/search/?api=1&query=Netaji+Bhawan+Elgin+Road+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "16:00",
+          "pill": {
+            "type": "sight",
+            "label": "Sightseeing"
+          },
+          "title": "Eden Gardens & the Burmese Pagoda",
+          "desc": "Under the stadium masonry, then the four-tiered 1854 pagoda a few minutes away.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Eden Gardens",
+              "href": "https://www.google.com/maps/search/?api=1&query=Eden+Gardens+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "17:15",
+          "pill": {
+            "type": "sight",
+            "label": "Boating"
+          },
+          "title": "Prinsep Ghat country boats",
+          "desc": "Two private hand-rowed wooden boats, flat ₹500 per boat. Drift out beneath the lit Vidyasagar Setu spans — the best light of the day.",
+          "media": {
+            "ph": "ph-prinsep",
+            "alt": "Prinsep Ghat colonnade with Vidyasagar Setu behind"
+          },
+          "links": [
+            {
+              "label": "Prinsep Ghat",
+              "href": "https://www.google.com/maps/search/?api=1&query=Prinsep+Ghat+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "19:30",
+          "pill": {
+            "type": "food",
+            "label": "Dinner"
+          },
+          "title": "Mughlai feast at Arsalan, Park Circus",
+          "desc": "Large family dining halls with a genuinely strong vegetarian side of the menu.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Arsalan, Park Circus",
+              "href": "https://www.google.com/maps/search/?api=1&query=Arsalan+Park+Circus+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "Order",
+            "text": "aloo biryani (potato slow-cooked in the basmati), paneer tikka kebab, tandoori roti."
+          },
+          "ticket": ""
+        }
+      ]
+    },
+    {
+      "id": "dec6",
+      "date": "2026-12-06",
+      "theme": "North sweep — earliest start of the trip",
+      "items": [
+        {
+          "time": "05:30",
+          "pill": {
+            "type": "sight",
+            "label": "Dawn"
+          },
+          "title": "Flower market under Howrah Bridge",
+          "desc": "Asia's largest flower market waking up along the river edge in the mist. Go early — by 7 AM the lanes are shoulder to shoulder.",
+          "media": {
+            "ph": "ph-flowers",
+            "alt": "Marigold garlands at Mullick Ghat flower market"
+          },
+          "links": [
+            {
+              "label": "Mullick Ghat",
+              "href": "https://www.google.com/maps/search/?api=1&query=Mullick+Ghat+Flower+Market+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "07:00",
+          "pill": {
+            "type": "food",
+            "label": "Breakfast"
+          },
+          "title": "Flurys, Park Street",
+          "desc": "English breakfast, croissants and single-estate Darjeeling in the room that has been doing this since 1927.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Flurys",
+              "href": "https://www.google.com/maps/search/?api=1&query=Flurys+Park+Street+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "Alternate",
+            "text": "Sharma Tea House, Ballygunge — Club Kachoris and clay-pot chai at about ₹120 a head."
+          },
+          "ticket": ""
+        },
+        {
+          "time": "08:30",
+          "pill": {
+            "type": "sight",
+            "label": "Heritage"
+          },
+          "title": "Jorasanko Thakurbari & Coffee House",
+          "desc": "Tagore's birthplace complex, then the College Street Coffee House for a hot infusion and an argument.",
+          "media": {
+            "ph": "ph-jorasanko",
+            "alt": "Red courtyard of Jorasanko Thakurbari"
+          },
+          "links": [
+            {
+              "label": "Jorasanko",
+              "href": "https://www.google.com/maps/search/?api=1&query=Jorasanko+Thakurbari+Kolkata"
+            },
+            {
+              "label": ">Coffee House",
+              "href": "https://www.google.com/maps/search/?api=1&query=Indian+Coffee+House+College+Street+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "11:00",
+          "pill": {
+            "type": "sight",
+            "label": "Temple"
+          },
+          "title": "Dakshineswar Kali Mandir",
+          "desc": "The nine-spired riverside complex. Finish the circuit and drive south — aim to be back at Baruipur by 3 PM for packing before the Odisha split.",
+          "media": {
+            "ph": "ph-dakshi",
+            "alt": "Dakshineswar Kali Temple by the river"
+          },
+          "links": [
+            {
+              "label": "Dakshineswar",
+              "href": "https://www.google.com/maps/search/?api=1&query=Dakshineswar+Kali+Temple+Kolkata"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        }
+      ]
+    },
+    {
+      "id": "dec7",
+      "date": "2026-12-07",
+      "theme": "The split — two vectors into Odisha",
+      "items": [
+        {
+          "time": "06:10",
+          "pill": {
+            "type": "rail",
+            "label": "Vector A"
+          },
+          "title": "Advance party leaves on Vande Bharat",
+          "desc": "Four travellers across two duty-pass tickets, chair car C4 — three seats confirmed, one on the waitlist. Puri at 1:00 PM, or Khurda Road at 11:50 for the second ticket. Check in at the beach rooms, then lunch at Wildgrass — Odia dalma and rice.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Howrah station",
+              "href": "https://www.google.com/maps/search/?api=1&query=Howrah+Railway+Station"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-vb"
+        },
+        {
+          "time": "14:30",
+          "pill": {
+            "type": "sight",
+            "label": "Advance run"
+          },
+          "title": "Konark Sun Temple, early",
+          "desc": "The advance party crosses the Puri–Konark Marine Drive and clear the 13th-century UNESCO site today — that removes the traffic risk from tomorrow's tighter schedule.",
+          "media": {
+            "ph": "ph-wheel",
+            "alt": "Carved wheel of the Konark Sun Temple"
+          },
+          "links": [
+            {
+              "label": "Konark Sun Temple",
+              "href": "https://www.google.com/maps/search/?api=1&query=Konark+Sun+Temple"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "18:55",
+          "pill": {
+            "type": "rail",
+            "label": "Vector B"
+          },
+          "title": "Main cohort boards 18409 at Shalimar",
+          "desc": "The other eleven take the Jagannath Express from Shalimar — Howrah's older riverside terminal, not Howrah Junction itself. Overnight on 3A, Puri at 4:35 AM, where the whole group meets on the platform.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-sleeper"
+        }
+      ]
+    },
+    {
+      "id": "dec8",
+      "date": "2026-12-08",
+      "theme": "Shared heritage, then dispersal",
+      "items": [
+        {
+          "time": "04:35",
+          "pill": {
+            "type": "sight",
+            "label": "Reunion"
+          },
+          "title": "All 13 together — Jagannath Temple darshan",
+          "desc": "Train in, refresh at the beach rooms, then morning darshan as one group. Street-side Puri alu dum and khaja for breakfast.",
+          "media": {
+            "ph": "ph-puri",
+            "alt": "Jagannath Temple skyline at Puri"
+          },
+          "links": [
+            {
+              "label": "Jagannath Temple",
+              "href": "https://www.google.com/maps/search/?api=1&query=Shree+Jagannath+Temple+Puri"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "10:15",
+          "pill": {
+            "type": "rail",
+            "label": "Coach fleet"
+          },
+          "title": "26-seater to Konark along Marine Drive",
+          "desc": "The eleven who haven't seen it yet get the coastal run, so nobody backtracks.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Marine Drive route",
+              "href": "https://www.google.com/maps/search/?api=1&query=Puri+Konark+Marine+Drive"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "13:30",
+          "pill": {
+            "type": "food",
+            "label": "Feast"
+          },
+          "title": "Odia heritage lunch at Dalma, Bhubaneswar",
+          "desc": "One table, one thali, before the group splits again.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Dalma",
+              "href": "https://www.google.com/maps/search/?api=1&query=Dalma+restaurant+Bhubaneswar"
+            }
+          ],
+          "note": {
+            "label": "Veg plan",
+            "text": "mati handi dalma, sweet kanika rice, saaga bhaja, chhena poda."
+          },
+          "ticket": ""
+        },
+        {
+          "time": "14:30",
+          "pill": {
+            "type": "rail",
+            "label": "Separation"
+          },
+          "title": "Team 4A peels off for the IndiGo flight",
+          "desc": "Independent taxi to the terminal for the 2:30 PM departure — this frees the coach from city traffic for the rest of the afternoon.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "BBI airport",
+              "href": "https://www.google.com/maps/search/?api=1&query=Biju+Patnaik+International+Airport+Bhubaneswar"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-flight4a-out"
+        },
+        {
+          "time": "14:45",
+          "pill": {
+            "type": "sight",
+            "label": "Capital heritage"
+          },
+          "title": "Dhauli Giri pagoda & the rock-cut caves",
+          "desc": "The white Buddhist peace pagoda on the Kalinga battlefield, then the monk cells at Khandagiri & Udayagiri.",
+          "media": {
+            "ph": "ph-dhauli",
+            "alt": "Dhauli Shanti Stupa, the white peace pagoda"
+          },
+          "links": [
+            {
+              "label": "Dhauli Giri",
+              "href": "https://www.google.com/maps/search/?api=1&query=Dhauli+Giri+Peace+Pagoda+Bhubaneswar"
+            },
+            {
+              "label": "Khandagiri",
+              "href": "https://www.google.com/maps/search/?api=1&query=Khandagiri+Udayagiri+Caves+Bhubaneswar"
+            }
+          ],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": ""
+        },
+        {
+          "time": "22:10",
+          "pill": {
+            "type": "rail",
+            "label": "Return"
+          },
+          "title": "Coromandel Express to Chennai",
+          "desc": "Coach drops everyone at Khurda Road Junction to meet 12841 on its way south. Eat near the platforms before boarding — the next proper meal is a long way away.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Khurda Road Junction",
+              "href": "https://www.google.com/maps/search/?api=1&query=Khurda+Road+Junction"
+            }
+          ],
+          "note": {
+            "label": "Boarding point",
+            "text": "the PNR is issued from Howrah (3:10 PM departure), so the berths are formally released there. File a boarding-point change with IRCTC before Dec 8, and tell the coach attendant."
+          },
+          "ticket": "t-coro"
+        }
+      ]
+    },
+    {
+      "id": "dec9",
+      "date": "2026-12-09",
+      "theme": "Chennai connection & the ride home",
+      "items": [
+        {
+          "time": "17:00",
+          "pill": {
+            "type": "rail",
+            "label": "Arrival"
+          },
+          "title": "12841 rolls into Chennai Central",
+          "desc": "The Coromandel finishes its run from Howrah at 5:00 PM and puts eleven travellers on a Chennai platform. Three hours before the connection — a wash-up and a proper meal, inside the station.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [
+            {
+              "label": "Chennai Central",
+              "href": "https://www.google.com/maps/search/?api=1&query=Chennai+Central+Railway+Station"
+            }
+          ],
+          "note": {
+            "label": "No station change",
+            "text": "12841 comes into Chennai Central (MAS) and 12601 leaves from it at 8:10 PM. Everything happens on one platform complex."
+          },
+          "ticket": ""
+        },
+        {
+          "time": "20:10",
+          "pill": {
+            "type": "rail",
+            "label": "Return"
+          },
+          "title": "12601 home to Payyanur",
+          "desc": "Ten seats in coach B4 on the Chennai–Mangalore Mail, out of Chennai Central at 8:10 PM. Payyanur at 9:48 AM on Thursday, Dec 10.",
+          "media": {
+            "ph": "",
+            "alt": ""
+          },
+          "links": [],
+          "note": {
+            "label": "",
+            "text": ""
+          },
+          "ticket": "t-home"
+        }
+      ]
+    }
+  ],
+  "tickets": [
+    {
+      "id": "t-pay",
+      "icon": "train",
+      "label": "Payyanur → Howrah · outbound",
+      "train": "12602 · Mangalore–Chennai Mail · dep 13:55",
+      "pnrs": [
+        "4865804605",
+        "4245836805"
+      ],
+      "klass": "3A",
+      "quota": "GN",
+      "day": "Dec 2",
+      "route": "Mangalore Central 13:55 → Chennai Central 06:10 · Dec 3",
+      "alloc": [
+        {
+          "pnr": "4865804605",
+          "coach": "B4",
+          "berths": [
+            17,
+            18,
+            19,
+            20,
+            23
+          ]
+        },
+        {
+          "pnr": "4245836805",
+          "coach": "B4",
+          "berths": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            63
+          ]
+        }
+      ],
+      "status": "Confirmed",
+      "subnote": "Both tickets are in coach B4 — one coach map above, berths 17–20, 23 on the first ticket and 57–61, 63 on the second."
+    },
+    {
+      "id": "t-how",
+      "icon": "train",
+      "label": "Chennai → Howrah · Coromandel",
+      "train": "12842 · Coromandel Express · dep 07:00",
+      "pnrs": [
+        "4865864688",
+        "4953032164"
+      ],
+      "klass": "3A",
+      "quota": "GN",
+      "day": "Dec 3",
+      "route": "Chennai Central 07:00 → Howrah 11:00 · Dec 4",
+      "alloc": [
+        {
+          "pnr": "4865864688",
+          "coach": "B4",
+          "berths": [
+            25,
+            26,
+            27,
+            28,
+            31
+          ]
+        },
+        {
+          "pnr": "4953032164",
+          "coach": "B4",
+          "berths": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            15
+          ]
+        }
+      ],
+      "status": "Confirmed",
+      "subnote": "Both tickets are in coach B4 — berths 25–28, 31 and 9–13, 15, all on one coach map."
+    },
+    {
+      "id": "t-flight4a",
+      "icon": "plane",
+      "type": "flight",
+      "label": "Group 4A · inbound flight",
+      "train": "IX 1131 · BLR 07:00 → CCU 09:40",
+      "pnrs": [
+        "O45M8S"
+      ],
+      "carrier": "Air India Express",
+      "pax": 2,
+      "route": "Bengaluru (BLR) → Kolkata (CCU)",
+      "day": "Dec 5",
+      "subnote": "Air India Express. IX 1131 is the airline's only Bengaluru–Kolkata service landing at 09:40, so the flight number is matched from the schedule rather than read off the ticket. Seat numbers still to be added."
+    },
+    {
+      "id": "t-vb",
+      "icon": "train",
+      "label": "Vector A · Advance party",
+      "train": "22895 · Vande Bharat Exp · dep 06:10",
+      "pnrs": [
+        "6840249706",
+        "6711841942"
+      ],
+      "klass": "CC",
+      "quota": "DP",
+      "day": "Dec 7",
+      "route": "Howrah 06:10 → Puri 13:00 · Khurda Road 11:50",
+      "alloc": [
+        {
+          "pnr": "6840249706",
+          "coach": "C4",
+          "berths": [
+            27
+          ]
+        },
+        {
+          "pnr": "6711841942",
+          "coach": "C4",
+          "berths": [
+            22,
+            23
+          ]
+        }
+      ],
+      "status": "Confirmed · 1 on waitlist",
+      "file": "PDF_VB_Ticket_Dec7.pdf",
+      "subnote": "Three seats confirmed in chair car C4 (22, 23, 27) on the duty-pass quota; the fourth passenger is still on the duty-pass waitlist (DPWL 1). One ticket runs through to Puri at 13:00, the other is booked to Khurda Road at 11:50."
+    },
+    {
+      "id": "t-sleeper",
+      "icon": "bed",
+      "label": "Vector B · Main cohort",
+      "train": "18409 · Jagannath Express · dep 18:55",
+      "pnrs": [
+        "5000364637",
+        "7000364389"
+      ],
+      "klass": "3A",
+      "quota": "GN",
+      "day": "Dec 7",
+      "route": "Shalimar 18:55 → Puri 04:35 · Dec 8",
+      "alloc": [
+        {
+          "pnr": "5000364637",
+          "coach": "B2",
+          "berths": [
+            65,
+            66,
+            67,
+            68,
+            69,
+            71
+          ]
+        },
+        {
+          "pnr": "7000364389",
+          "coach": "B3",
+          "berths": [
+            65,
+            66,
+            67,
+            68,
+            69
+          ]
+        }
+      ],
+      "status": "Confirmed",
+      "file": "Overnight_Sleeper_HWH_PURI.pdf",
+      "subnote": "Two PNRs, two coaches — B2 holds the six on the first ticket, B3 the five on the second."
+    },
+    {
+      "id": "t-coro",
+      "icon": "train",
+      "label": "Vector C · Return link",
+      "train": "12841 · Coromandel Express · dep 15:10",
+      "pnrs": [
+        "6839282717",
+        "6210875281"
+      ],
+      "klass": "3A",
+      "quota": "GN",
+      "day": "Dec 8",
+      "route": "Howrah 15:10 → Chennai Central 17:00 · Dec 9",
+      "alloc": [
+        {
+          "pnr": "6839282717",
+          "coach": "B1",
+          "berths": [
+            41,
+            42,
+            43,
+            44,
+            47
+          ]
+        },
+        {
+          "pnr": "6210875281",
+          "coach": "B1",
+          "berths": [
+            49,
+            50,
+            51,
+            52,
+            53,
+            55
+          ]
+        }
+      ],
+      "status": "Confirmed",
+      "file": "Coromandel_Return_11Pax.pdf",
+      "subnote": "Both PNRs sit in coach B1, berths 41–55, eleven seats in all. The ticket is issued from Howrah (15:10 departure) — file a boarding-point change for Khurda Road before Dec 8."
+    },
+    {
+      "id": "t-flight4a-out",
+      "icon": "plane",
+      "type": "flight",
+      "label": "Group 4A · outbound flight",
+      "train": "IndiGo · BBI 14:30 → 15:40",
+      "pnrs": [
+        "ABWFVJ"
+      ],
+      "carrier": "IndiGo",
+      "pax": 2,
+      "route": "Bhubaneswar (BBI) → Kolkata (CCU)",
+      "day": "Dec 8",
+      "subnote": "IndiGo. The 14:30 departure from Bhubaneswar is 6E 598, which lands in Kolkata at 15:40 — matching the departure time on the plan. Seat numbers and the final destination still to be confirmed."
+    },
+    {
+      "id": "t-home",
+      "icon": "train",
+      "label": "Return · Chennai → Payyanur",
+      "train": "12601 · Chennai–Mangalore Mail · dep 20:10",
+      "pnrs": [
+        "1000419341",
+        "7000419462"
+      ],
+      "klass": "3A",
+      "quota": "GN",
+      "day": "Dec 9",
+      "route": "Chennai Central 20:10 → Payyanur 09:48 · Dec 10",
+      "alloc": [
+        {
+          "pnr": "1000419341",
+          "coach": "B4",
+          "berths": [
+            57,
+            58,
+            59,
+            60,
+            61,
+            62
+          ]
+        },
+        {
+          "pnr": "7000419462",
+          "coach": "B4",
+          "berths": [
+            65,
+            66,
+            68,
+            71
+          ]
+        }
+      ],
+      "status": "Confirmed",
+      "subnote": "Ten confirmed seats, both PNRs in coach B4. Berths 63, 64, 67, 69 and 70 in that coach belong to other passengers."
+    }
+  ],
+  "vouchers": [
+    {
+      "label": "Baruipur stay",
+      "file": "Aami_Bangali_Stay_Voucher.pdf"
+    },
+    {
+      "label": "Kolkata coach (17-str)",
+      "file": "Tempo_Traveller_17Str_Kolkata.pdf"
+    },
+    {
+      "label": "Odisha coach (26-str)",
+      "file": "Odisha_26Str_Luxury_Coach.pdf"
+    }
+  ],
+  "gallery": [
+    {
+      "ph": "ph-flowers",
+      "alt": "Marigold garlands at Mullick Ghat flower market",
+      "caption": "Mullick Ghat flower market",
+      "sub": "Dec 6 · dawn"
+    },
+    {
+      "ph": "ph-jorasanko",
+      "alt": "Red courtyard of Jorasanko Thakurbari",
+      "caption": "Jorasanko Thakurbari",
+      "sub": "Dec 6 · Tagore's home"
+    },
+    {
+      "ph": "ph-dakshi",
+      "alt": "Dakshineswar Kali Temple",
+      "caption": "Dakshineswar",
+      "sub": "Dec 6 · riverfront"
+    },
+    {
+      "ph": "ph-prinsep",
+      "alt": "Prinsep Ghat colonnade with Vidyasagar Setu behind",
+      "caption": "Prinsep Ghat",
+      "sub": "Dec 5 · boating"
+    },
+    {
+      "ph": "ph-howrah",
+      "alt": "Howrah Bridge in morning fog",
+      "caption": "Howrah Bridge",
+      "sub": "Dec 3–4 · arrival"
+    },
+    {
+      "ph": "ph-puri",
+      "alt": "Jagannath Temple skyline at Puri",
+      "caption": "Jagannath Temple",
+      "sub": "Dec 8 · darshan"
+    },
+    {
+      "ph": "ph-wheel",
+      "alt": "Konark Sun Temple stone wheel",
+      "caption": "Konark Sun Temple",
+      "sub": "Dec 7 & 8"
+    },
+    {
+      "ph": "ph-dhauli",
+      "alt": "Dhauli Shanti Stupa, white peace pagoda",
+      "caption": "Dhauli Shanti Stupa",
+      "sub": "Dec 8 · Bhubaneswar"
+    }
+  ],
+  "timeline": [
+    {
+      "when": "Wed 2 Dec",
+      "place": "Payyanur",
+      "detail": "12602 · 13:55 · B4"
+    },
+    {
+      "when": "Thu 3 Dec",
+      "place": "Chennai",
+      "detail": "in 06:10 · out 07:00"
+    },
+    {
+      "when": "Fri 4 Dec",
+      "place": "Howrah",
+      "detail": "arrive 11:00"
+    },
+    {
+      "when": "4–6 Dec",
+      "place": "Baruipur",
+      "detail": "base · Kolkata days"
+    },
+    {
+      "when": "Mon 7 Dec",
+      "place": "Puri",
+      "detail": "22895 · 18409"
+    },
+    {
+      "when": "Tue 8 Dec",
+      "place": "Konark",
+      "detail": "Bhubaneswar · 12841"
+    },
+    {
+      "when": "Wed 9 Dec",
+      "place": "Chennai",
+      "detail": "17:00 in · 20:10 out"
+    },
+    {
+      "when": "Thu 10 Dec",
+      "place": "Payyanur",
+      "detail": "home 09:48"
+    }
+  ],
+  "map": {
+    "mode": "keep",
+    "caption": "",
+    "places": [
+      {
+        "name": "Payyanur",
+        "lat": 12.1,
+        "lon": 75.2,
+        "kind": "stop"
+      },
+      {
+        "name": "Chennai",
+        "lat": 13.08,
+        "lon": 80.27,
+        "kind": "stop"
+      },
+      {
+        "name": "Howrah",
+        "lat": 22.58,
+        "lon": 88.31,
+        "kind": "stop"
+      },
+      {
+        "name": "Baruipur",
+        "lat": 22.36,
+        "lon": 88.43,
+        "kind": "stop"
+      },
+      {
+        "name": "Puri",
+        "lat": 19.81,
+        "lon": 85.83,
+        "kind": "stop"
+      },
+      {
+        "name": "Konark",
+        "lat": 19.89,
+        "lon": 86.09,
+        "kind": "stop"
+      },
+      {
+        "name": "Bhubaneswar",
+        "lat": 20.3,
+        "lon": 85.82,
+        "kind": "air"
+      },
+      {
+        "name": "Bengaluru",
+        "lat": 12.97,
+        "lon": 77.59,
+        "kind": "air"
+      }
+    ],
+    "legs": [
+      {
+        "from": 0,
+        "to": 1,
+        "mode": "rail"
+      },
+      {
+        "from": 1,
+        "to": 2,
+        "mode": "rail"
+      },
+      {
+        "from": 2,
+        "to": 3,
+        "mode": "rail"
+      },
+      {
+        "from": 3,
+        "to": 4,
+        "mode": "rail"
+      },
+      {
+        "from": 4,
+        "to": 5,
+        "mode": "rail"
+      },
+      {
+        "from": 5,
+        "to": 6,
+        "mode": "rail"
+      },
+      {
+        "from": 6,
+        "to": 2,
+        "mode": "air"
+      },
+      {
+        "from": 7,
+        "to": 2,
+        "mode": "air"
+      },
+      {
+        "from": 2,
+        "to": 1,
+        "mode": "rail"
+      },
+      {
+        "from": 1,
+        "to": 0,
+        "mode": "rail"
+      }
+    ],
+    "inset": {
+      "enabled": true,
+      "title": "DEC 4 – 8 · ZOOMED",
+      "places": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  }
+}
