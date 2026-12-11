@@ -1,0 +1,8 @@
+gallery/node_modules/
+gallery/.next/
+gallery/demo/pgdata/
+gallery/demo/storage/
+gallery/.vercel/
+gallery/tmp/
+gallery/tsconfig.tsbuildinfo
+gallery/next-env.d.ts

@@ -1,0 +1,53 @@
+# The always-on half of Trip Album: a local Telegram Bot API server plus the
+# ingest worker. Neither belongs on Vercel — one needs a persistent volume, the
+# other needs to outlive a request.
+#
+#   cp .env.example .env   # fill in TELEGRAM_*, DATABASE_URL, SUPABASE_*
+#   docker compose up -d
+services:
+  bot-api:
+    image: tdlib/telegram-bot-api:latest
+    restart: unless-stopped
+    # Only the worker talks to it; never expose 8081 publicly.
+    ports:
+      - "127.0.0.1:8081:8081"
+    volumes:
+      - bot-api-data:/data
+    environment:
+      TELEGRAM_API_ID: ${TELEGRAM_API_ID}
+      TELEGRAM_API_HASH: ${TELEGRAM_API_HASH}
+    command:
+      - "--local"
+      - "--api-id=${TELEGRAM_API_ID}"
+      - "--api-hash=${TELEGRAM_API_HASH}"
+      - "--dir=/data"
+      - "--http-port=8081"
+
+  worker:
+    build:
+      context: ../..
+      dockerfile: deploy/ingest/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - bot-api
+    ports:
+      # The bot API server posts the webhook here. Keep it on the private network.
+      - "127.0.0.1:8787:8787"
+    environment:
+      BOT_API_BASE: http://bot-api:8081
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN}
+      WEBHOOK_SECRET: ${WEBHOOK_SECRET}
+      DATABASE_URL: ${DATABASE_URL}
+      SUPABASE_URL: ${SUPABASE_URL}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY}
+      SUPABASE_BUCKET: ${SUPABASE_BUCKET:-trip-album}
+      NEXT_PUBLIC_SITE_URL: ${NEXT_PUBLIC_SITE_URL}
+      REVALIDATE_SECRET: ${REVALIDATE_SECRET}
+      WEBHOOK_PORT: "8787"
+    volumes:
+      # getFile returns an absolute path on the bot-api disk; the worker reads it
+      # from this shared volume instead of downloading over HTTP.
+      - bot-api-data:/data:ro
+
+volumes:
+  bot-api-data:

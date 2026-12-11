@@ -1,0 +1,3 @@
+# Jekyll: keep the Next app out of the GitHub Pages build.
+exclude:
+  - gallery

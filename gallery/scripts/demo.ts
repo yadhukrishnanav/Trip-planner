@@ -1,0 +1,230 @@
+/**
+ * Seeds a demo trip from demo/raw/*.jpg.
+ *
+ *   npm run demo
+ *
+ * Mirrors what the system now does: photos arrive with a capture date and no
+ * album, and the admin groups a few of them afterwards. Deliberately leaves some
+ * photos uncategorised and two albums with share links (one open, one with a
+ * passphrase) so every screen has realistic data.
+ */
+import fs from 'node:fs/promises'
+import path from 'node:path'
+import { closeDb, query, queryOne } from '../src/lib/db'
+import { makeThumb } from '../src/lib/images'
+import { putObject } from '../src/lib/storage'
+import { zonedInstant } from '../src/lib/exif'
+import { hashPassphrase } from '../src/lib/auth'
+import { publishAlbum } from '../src/lib/publish'
+
+const SLUG = 'goa-2026'
+const TIMEZONE = 'Asia/Kolkata'
+/**
+ * The demo's stand-in for Telegram's chat id. It is stored on every photo
+ * because (chat_id, message_id) is a photo's address in the archive — what a
+ * delete and an original download both need to name.
+ */
+const CHAT_ID = -1001234567890
+const ADMIN_EMAIL = 'organiser@example.com'
+const ADMIN_PASS = 'sunset-at-vagator' // demo only; `npm run demo` prints it
+
+/** capture wall-clock has no zone — interpreted in the trip's zone, like real EXIF */
+const SEED: Array<{ file: string; at: string; member: string; caption: string }> = [
+  { file: 'room-1.jpg', at: '2026-11-07T07:20:00', member: 'arjun', caption: 'Morning light in the homestay' },
+  { file: 'street-1.jpg', at: '2026-11-07T11:45:00', member: 'arjun', caption: 'The lane behind the bakery' },
+  { file: 'food-1.jpg', at: '2026-11-07T13:30:00', member: 'meera', caption: 'Fish thali and feni, obviously' },
+  { file: 'beach-1.jpg', at: '2026-11-07T17:05:00', member: 'meera', caption: 'Ran straight into the water' },
+  { file: 'sunset-1.jpg', at: '2026-11-07T18:12:00', member: 'arjun', caption: 'Going on the wall' },
+  { file: 'friends-1.jpg', at: '2026-11-07T18:40:00', member: 'kabir', caption: 'Waiting for the last of it' },
+  { file: 'beach-2.jpg', at: '2026-11-08T06:40:00', member: 'meera', caption: '' },
+  { file: 'street-1.jpg', at: '2026-11-08T12:10:00', member: 'kabir', caption: 'Same lane, better light' },
+  { file: 'friends-1.jpg', at: '2026-11-08T17:35:00', member: 'kabir', caption: 'One last swim before the train' },
+  { file: 'food-1.jpg', at: '2026-11-08T20:15:00', member: 'arjun', caption: 'Big dinner, no regrets' },
+]
+
+async function main() {
+  const rawDir = path.join(process.cwd(), 'demo', 'raw')
+  const files = await fs.readdir(rawDir).catch(() => [] as string[])
+  if (!files.length) {
+    console.error(`No photos in ${rawDir}.`)
+    process.exit(1)
+  }
+
+  // --- admin credential --------------------------------------------------
+  await query(
+    `insert into admin_user (email, pass_hash) values ($1, $2)
+     on conflict (email) do update set pass_hash = excluded.pass_hash`,
+    [ADMIN_EMAIL, await hashPassphrase(ADMIN_PASS)],
+  )
+
+  // --- trip --------------------------------------------------------------
+  const trip = await queryOne<{ id: string }>(
+    `insert into trip (slug, title, description, time_zone, chat_id, starts_at, ends_at, is_indexable, external_trip_id)
+     values ($1,$2,$3,$4,$5,$6,$7,$8,$9)
+     on conflict (slug) do update set title = excluded.title, description = excluded.description,
+       external_trip_id = excluded.external_trip_id
+     returning id`,
+    [
+      SLUG,
+      'Goa 2026',
+      'Six of us, one group chat, four days of salt and susegad.',
+      TIMEZONE,
+      '-1001234567890',
+      new Date('2026-11-07T00:00:00Z'),
+      new Date('2026-11-10T00:00:00Z'),
+      false,
+      // The id the Trip-planner app knows this trip by; /from/<this> redirects.
+      'goa-2026',
+    ],
+  )
+  if (!trip) throw new Error('could not create the demo trip')
+
+  // Idempotent re-seed.
+  await query('delete from album_session')
+  await query('delete from album')
+  await query('delete from photo where trip_id = $1', [trip.id])
+
+  // --- members -----------------------------------------------------------
+  const members = new Map<string, string>()
+  const tgIds: Record<string, bigint> = { arjun: 1001n, meera: 1002n, kabir: 1003n }
+  for (const [username, id] of Object.entries(tgIds)) {
+    const row = await queryOne<{ id: string }>(
+      `insert into member (trip_id, tg_user_id, username, display_name)
+       values ($1,$2,$3,$4)
+       on conflict (trip_id, tg_user_id) do update set username = excluded.username
+       returning id`,
+      [trip.id, String(id), username, username.charAt(0).toUpperCase() + username.slice(1)],
+    )
+    if (row) members.set(username, row.id)
+  }
+
+  // --- photos: date only, no album ---------------------------------------
+  let messageId = 5000
+  const photoIds: string[] = []
+  for (const [index, entry] of SEED.entries()) {
+    const buf = await fs.readFile(path.join(rawDir, entry.file))
+    // Seed thumb-only, exactly like ingest. The web copies for the two demo
+    // albums are generated by the publish step below, which is the path a real
+    // organiser takes — and which the demo therefore keeps honest.
+    const variants = await makeThumb(buf)
+    const id = crypto.randomUUID()
+    photoIds.push(id)
+
+    await putObject(`thumb/${trip.id}/${id}.jpg`, variants.thumb)
+
+    await query(
+      `insert into photo
+         (id, trip_id, chat_id, message_id, file_unique_id, file_id, member_id, caption,
+          taken_at, taken_at_source, sort_index, width, height, bytes, web_key, thumb_key, blur_color)
+       values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17)`,
+      [
+        id,
+        trip.id,
+        String(CHAT_ID),
+        String(messageId++),
+        `demo-${SLUG}-${index}-${entry.file}`,
+        `demo-file-${id}`,
+        members.get(entry.member) ?? null,
+        entry.caption,
+        zonedInstant(entry.at, TIMEZONE),
+        'exif',
+        index,
+        variants.width,
+        variants.height,
+        String(buf.length),
+        // no web copy yet: publishing the albums below produces them
+        '',
+        `thumb/${trip.id}/${id}.jpg`,
+        variants.dominant,
+      ],
+    )
+  }
+
+  // --- albums: created by the admin, sharing the photos they contain ------
+  const beachIds = [photoIds[3], photoIds[6], photoIds[8]].filter(Boolean) as string[]
+  const sunsetIds = [photoIds[4], photoIds[5]].filter(Boolean) as string[]
+
+  const beach = await queryOne<{ id: string; share_slug: string }>(
+    `insert into album (trip_id, title, share_slug, description, is_public, sort_order)
+     values ($1,$2,$3,$4,true,0) returning id, share_slug`,
+    [trip.id, 'Beach days', 'beachdays', 'Three dips, one sunburn.'],
+  )
+  const sunset = await queryOne<{ id: string; share_slug: string }>(
+    `insert into album (trip_id, title, share_slug, description, passphrase_hash, is_public, sort_order)
+     values ($1,$2,$3,$4,$5,true,1) returning id, share_slug`,
+    [trip.id, 'Sunsets', 'sunsets26', 'Private — the ones worth printing.', await hashPassphrase('vagator')],
+  )
+
+  if (beach) await query('update photo set album_id = $1 where id = any($2::uuid[])', [beach.id, beachIds])
+  if (sunset) await query('update photo set album_id = $1 where id = any($2::uuid[])', [sunset.id, sunsetIds])
+
+  const cover = await queryOne<{ id: string }>(
+    `select id from photo where trip_id = $1 and album_id = $2 order by taken_at limit 1`,
+    [trip.id, sunset?.id ?? null],
+  )
+  if (cover) await query('update trip set cover_photo_id = $2 where id = $1', [trip.id, cover.id])
+
+  // --- a few reactions, per member --------------------------------------
+  const allPhotos = await query<{ id: string }>('select id from photo where trip_id = $1 order by taken_at', [trip.id])
+  const memberIds = [...members.values()]
+  for (const [i, photo] of allPhotos.entries()) {
+    for (const mid of memberIds.slice(0, (i % 3) + 1)) {
+      await query(
+        `insert into reaction (photo_id, member_id) values ($1,$2)
+         on conflict (photo_id, member_id, kind) do nothing`,
+        [photo.id, mid],
+      )
+    }
+  }
+
+  // --- publish exactly the photos in a shared album ----------------------
+  // In production this pulls each original from Telegram. The demo has the
+  // originals on disk, so it stands in for the bot API here; the write path is
+  // identical, and the storage numbers below are the real ones.
+  const rawByFile = new Map(SEED.map((entry, i) => [photoIds[i], entry.file]))
+  let generated = 0
+  for (const album of [beach, sunset]) {
+    if (!album) continue
+    const result = await publishAlbum(album.id, {
+      readOriginal: async (file) => {
+        const name = rawByFile.get(file.file_unique_id) ?? SEED[0]!.file
+        return fs.readFile(path.join(rawDir, name))
+      },
+    })
+    generated += result.generated
+    if (result.failed.length) console.warn(`  publish: ${result.failed.length} failed`, result.failed)
+  }
+
+  const count = await queryOne<{ n: string }>('select count(*) as n from photo where trip_id = $1', [trip.id])
+  const bytes = await diskUsage(path.join(process.cwd(), 'demo/storage'))
+
+  console.log(`\nSeeded ${count?.n ?? 0} photos (${beachIds.length} in "Beach days", ${sunsetIds.length} in "Sunsets", rest uncategorised)`)
+  console.log(`  Trip album     /t/${SLUG}`)
+  console.log(`  Open share     /s/${beach?.share_slug}          (no passphrase)`)
+  console.log(`  Gated share    /s/${sunset?.share_slug}         (passphrase: vagator)`)
+  console.log(`  Admin login    /admin   ${ADMIN_EMAIL} / ${ADMIN_PASS}`)
+  console.log(`  From planner   /from/goa-2026          (redirects to /t/${SLUG})`)
+  console.log(
+    `\nStorage: ${(bytes / 1024).toFixed(0)} KB on disk for ${count?.n ?? 0} photos ` +
+      `(thumbs for all, web copies for the ${generated} published).`,
+  )
+
+  await closeDb()
+}
+
+/** Bytes on disk under the demo storage root, for the summary line. */
+async function diskUsage(dir: string): Promise<number> {
+  let total = 0
+  for (const entry of await fs.readdir(dir, { withFileTypes: true }).catch(() => [])) {
+    const full = path.join(dir, entry.name)
+    if (entry.isDirectory()) total += await diskUsage(full)
+    else total += (await fs.stat(full)).size
+  }
+  return total
+}
+
+main().catch(async (err) => {
+  console.error(err)
+  await closeDb().catch(() => {})
+  process.exit(1)
+})

@@ -1,0 +1,45 @@
+{
+  "name": "trip-album",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telegram group photos -> a published, date-ordered trip album",
+  "scripts": {
+    "dev": "next dev -p 3111",
+    "build": "next build",
+    "start": "next start -p 3111",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "worker": "tsx src/ingest/worker.ts",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "demo": "DEMO_PGLITE=1 tsx scripts/migrate.ts && DEMO_PGLITE=1 tsx scripts/demo.ts",
+    "demo:reset": "rm -rf demo/pgdata demo/storage && npm run demo",
+    "dev:demo": "DEMO_PGLITE=1 next dev -p 3111",
+    "bot:check": "tsx scripts/live-check.ts",
+    "dev:tunnel": "tsx scripts/dev-tunnel.ts",
+    "admin:create": "tsx scripts/create-admin.ts"
+  },
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "exif-reader": "^2.0.3",
+    "next": "^16.1.1",
+    "pg": "^8.23.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.34.3",
+    "zod": "^4.0.2"
+  },
+  "devDependencies": {
+    "@types/exif-reader": "^1.0.0",
+    "@types/node": "^22",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^16.1.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5",
+    "vitest": "^3.2.4"
+  }
+}
